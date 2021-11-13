@@ -1,7 +1,5 @@
 Welcome to the danceblue-react-app wiki!
 
-If you are reading this, you are likely a new CS499 Senior Design group that chose to help out DanceBlue with some app maintenance. We really appreciate your help and look forward to seeing your contribution to this ever evolving app!
-
 Our app runs off of some popular Javascript frameworks that you will want to familiarize yourself with:
 
 * [React Native](https://reactnative.dev/docs/getting-started)
